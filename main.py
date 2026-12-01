@@ -8,10 +8,11 @@ No network, no secrets, no dynamic imports.
 import os
 
 SENTENCE = (
-    "Robot vacuum cleaner, 2026: a flat disc that roamed the floor alone, "
-    "bumping chair legs and skirting boards, eating charging cables and "
-    "stray socks, returning to its dock to recharge, and households named "
-    "it and thanked it out loud, as if it were a pet."
+    "Robot vacuum cleaner, 2026: a flat disc that roamed alone, "
+    "bumping chair legs and skirting, eating charging cables and "
+    "socks, returning to its dock to recharge, and households named "
+    "it, thanked it out loud, and forgave it the cables, as one "
+    "forgives a pet."
 )
 
 
